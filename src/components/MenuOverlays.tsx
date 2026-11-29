@@ -62,16 +62,23 @@ export function MenuOverlays({
         <div className="w-full max-w-5xl rounded-lg border border-white/15 bg-[#10131A]/95 p-5 sm:p-7 shadow-2xl my-auto">
           {/* Header */}
           <div className="flex flex-col gap-3 border-b border-white/10 pb-5 sm:flex-row sm:items-start sm:justify-between">
-            <div>
-              <div className="text-xs font-semibold tracking-widest text-amber-400">
-                TOP-DOWN STREET PURSUIT
+            <div className="flex items-center gap-4">
+              <img
+                src="/assets/aistudio/file_000000001bb482118c632c0da72a68c0_6b4b44dd.png"
+                alt="Neon Runner 1 Logo"
+                className="h-20 w-20 sm:h-24 sm:w-24 shrink-0 rounded-2xl object-cover shadow-lg ring-1 ring-cyan-400/40"
+              />
+              <div>
+                <div className="text-xs font-semibold tracking-widest text-amber-400">
+                  TOP-DOWN STREET PURSUIT
+                </div>
+                <h1 className="mt-1 font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl text-balance">
+                  Neon Runner 1
+                </h1>
+                <p className="mt-1 max-w-xl text-sm text-slate-300">
+                  Pick your runner, outrun city patrol cruisers, and wipe out Vinnie’s syndicate crew on foot or behind the wheel.
+                </p>
               </div>
-              <h1 className="mt-1 font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl text-balance">
-                Neon Runner 1
-              </h1>
-              <p className="mt-1 max-w-xl text-sm text-slate-300">
-                Pick your runner, outrun city patrol cruisers, and wipe out Vinnie’s syndicate crew on foot or behind the wheel.
-              </p>
             </div>
 
             <div className="flex items-center gap-4 shrink-0">
@@ -305,8 +312,21 @@ export function MenuOverlays({
     return (
       <div className="fixed inset-0 z-30 flex items-center justify-center bg-[#090B0F]/75 p-4 backdrop-blur-xs">
         <div className="w-full max-w-sm rounded-lg border border-white/15 bg-[#10131A] p-6 shadow-2xl">
-          <h2 className="font-display text-3xl font-extrabold text-white">Game Paused</h2>
-          <p className="mt-1 text-sm text-slate-400">Catch your breath before hitting the avenue.</p>
+          <div className="flex items-center gap-3.5">
+            <img
+              src="/assets/aistudio/file_000000001bb482118c632c0da72a68c0_6b4b44dd.png"
+              alt="Neon Runner 1 Logo"
+              className="h-12 w-12 shrink-0 rounded-xl object-cover ring-1 ring-cyan-400/35"
+            />
+            <div>
+              <h2 className="font-display text-3xl font-extrabold leading-none text-white">
+                Game Paused
+              </h2>
+              <p className="mt-1 text-xs text-slate-400">
+                Catch your breath before hitting the avenue.
+              </p>
+            </div>
+          </div>
 
           <div className="mt-6 flex flex-col gap-2.5">
             <button
