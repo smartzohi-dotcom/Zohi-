@@ -1,0 +1,6 @@
+{
+  "name": "Liberty Run 97",
+  "description": "Top-down 1997 arcade street racing and police pursuit game across a 2.5D city grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
